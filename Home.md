@@ -31,8 +31,11 @@ For large numbers of XML files on the command above you should add the argument 
 The validation report created as a result of FSValidator contains info only for the invalid files.At the tail of the report you can also see some general information like the following:
 
 ` Total parsed files:9169`
+
 ` Total time (ms):16475`
+
 ` Number of valid records:6056`
+
 ` Number of invalid records:3113`
 
 
