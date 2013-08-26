@@ -1,4 +1,4 @@
 Welcome to the FSValidator wiki!
 
 ***
-### How it works
+## How it works
