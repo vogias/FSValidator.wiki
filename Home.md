@@ -25,7 +25,7 @@ Edit the following attribute in the configure.properties file:
 
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where FSValidator.java is located and enter the following:
 
-`java -jar FSValidator.jar`
+> java -jar FSValidator.jar
 
 When the FSValidator completes its run in the destination folder path given in previous step will be created a folder named VALID and a folder named INVALID that contain the relative XML files.If you have chosen the FSValidator to create a report you can find it in the destination folder.
 
