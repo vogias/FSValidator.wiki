@@ -19,3 +19,7 @@ Edit the following attribute in the configure.properties file:
 `validation.xsd.url=url to xsd`
 
 `validation.report.mode=true|false`
+
+Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where FSValidator.java is located and enter the following:
+
+`java -jar FSValidator.jar`
