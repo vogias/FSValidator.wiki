@@ -12,7 +12,10 @@ First you should download it from [here](https://pithos.okeanos.grnet.gr/public/
 
 Edit the following attribute in the configure.properties file:
 
-`validation.folder.source="the input source folder path"`\n
-`validation.folder.destination="the output folder path"`\n
-`validation.xsd.url=url to xsd`\n
-`validation.report.mode=true|false`\n
+`validation.folder.source="the input source folder path"`
+
+`validation.folder.destination="the output folder path"`
+
+`validation.xsd.url=url to xsd`
+
+`validation.report.mode=true|false`
