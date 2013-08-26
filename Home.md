@@ -24,6 +24,8 @@ Depending on the operating system of your machine open cmd (for Windows) a bash 
 
 `java -jar FSValidator.jar`
 
+When the FSValidator completes its run in the destination folder path given in previous step will be created a folder named VALID and a folder named INVALID that contain the relative XML files.If you have chosen the FSValidator to create a report you can find it in the destination folder.
+
 **_Tip:_**
 For large numbers of XML files on the command above you should add the argument Xmx and define the maximum size of heap size that should be used by the java virtual machine like this:
 `java -Xmx4096m -jar FSValidator.java`
