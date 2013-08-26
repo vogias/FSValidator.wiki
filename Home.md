@@ -11,9 +11,13 @@ First you should download it from [here](https://pithos.okeanos.grnet.gr/public/
 3. configure.properties file
 
 Edit the configure.properties file:
+
 `validation.folder.source=C:\\Users\\vogias\\Desktop\\ODS_DATA\\data\\mdstore\\p1\\`
+
 `validation.folder.destination=C:\\Users\\vogias\\Desktop\\Destination\\`
+
 `validation.xsd.url=http://83.212.101.124/odsAP/lomODS.xsd`
 
 `#true or false`
+
 `validation.report.mode=true`
