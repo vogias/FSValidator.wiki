@@ -7,7 +7,7 @@ FSValidator is a simple java implemented cmd based utility used for validating l
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 ***
 ## How it works
-First you should download it from [here](https://pithos.okeanos.grnet.gr/public/3z8xBkwvFTvzG2ACMIcaR4).Unrar it to a convenient place in your system.The unrared package should contain the following files:
+First you should download it from [here](https://pithos.okeanos.grnet.gr/public/Xzlk0pMboQT0Z7Kyj3kkf3).Unrar it to a convenient place in your system.The unrared package should contain the following files:
 
 1. FSValidator.jar executable
 2. FSValidator_lib folder
@@ -44,6 +44,5 @@ The validation report created as a result of FSValidator contains info only for 
 ` Number of valid records:6056`
 
 ` Number of invalid records:3113`
-
 
 
