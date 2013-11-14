@@ -45,4 +45,6 @@ The validation report created as a result of FSValidator contains info only for 
 
 ` Number of invalid records:3113`
 
+## Log file structure
 
+"%{DATA:date} %{DATA:repository} %{GREEDYDATA:schemaLocation} %{INT:records} %{INT:duration} %{INT:validFiles} %{INT:notValidFiles}"
