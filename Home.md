@@ -47,4 +47,4 @@ The validation report created as a result of FSValidator contains info only for 
 
 ## Log file structure
 
-DATE---REPONAME---SCHEMA_LOCATION---RECORDSNUM---DURATION---VALIDFILESNUM---INVALIDFILESNUM
+> DATE---REPONAME---SCHEMA_LOCATION---RECORDSNUM---DURATION---VALIDFILESNUM---INVALIDFILESNUM
