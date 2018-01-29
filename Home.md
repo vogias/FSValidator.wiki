@@ -7,21 +7,18 @@ FSValidator is a simple java implemented cmd based utility used for validating l
 The latest jdk should be installed from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 ***
 ## How it works
-First you should download it from [here]().Unrar it to a convenient place in your system.The unrared package should contain the following files:
 
-1. FSValidator.jar executable
-2. FSValidator_lib folder
-3. configure.properties file
-
-Edit the following attribute in the configure.properties file:
-
-`validation.folder.source="the input source folder path"`
+Edit the following attributes in the configure.properties file:
 
 `validation.folder.destination="the output folder path"`
 
 `validation.xsd.url=url to xsd`
 
 `validation.report.mode=true|false`
+
+`validation.report.extended=true|false`
+
+`log.file.path=path to log folder`
 
 Depending on the operating system of your machine open cmd (for Windows) a bash command program(for linux),change to directory where FSValidator.jar is located and enter the following:
 
